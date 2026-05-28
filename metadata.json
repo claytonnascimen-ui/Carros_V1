@@ -1,0 +1,6 @@
+{
+  "name": "Landing Page de Venda de Carros",
+  "description": "Uma landing page de alta conversão para venda de veículo elétrico premium, contendo configurador visual de cores, especificações interativas, agendamento de test-drive e simulação de parcelamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
